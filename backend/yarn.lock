@@ -4787,10 +4787,10 @@ object.values@^1.2.1:
     define-properties "^1.2.1"
     es-object-atoms "^1.0.0"
 
-objection@4.4.3:
-  version "4.4.3"
-  resolved "https://registry.yarnpkg.com/objection/-/objection-4.4.3.tgz#aa965ccb29cfd97b3717539ac73f9095c94a5cbf"
-  integrity sha512-Ie1jBkoQvzCT7SBuh1nNl/c2gC6lACOy6vY7dygWyZr70bP1Um660XbxCLhXAQ9Uqwok4LWLjzsnKgNd7JpV6w==
+objection@4.4.6:
+  version "4.4.6"
+  resolved "https://registry.yarnpkg.com/objection/-/objection-4.4.6.tgz#c4cb3e78432154805e022301bd067a7348f8e692"
+  integrity sha512-7fUkzSwqpJfsXUyKibFZa0or40CW8T+ggAOcCgFznErJ8eEdU2fdzTS7fWvWzEOlDd907Ju4lNCCvrjBlx+uMQ==
   dependencies:
     ajv "^8.17.1"
     ajv-formats "^3.0.1"

@@ -9,7 +9,7 @@
     "express-session": "1.19.0",
     "knex": "3.3.0",
     "morgan": "1.12.1",
-    "objection": "4.4.3",
+    "objection": "4.4.6",
     "pg": "8.23.1",
     "redis": "3.1.2"
   },
