@@ -102,6 +102,7 @@ open an issue or PR.
     - `frontend/` contains all your CSS, JS, images, fonts, etc. and is managed by esbuild
     - Custom `502.html` and `maintenance.html` pages
     - Generate favicons using modern best practices
+    - Use [Stampy](https://github.com/nickjj/stampy) to digest and compress static files with optional CDN support
 - **Express defaults that are changed**:
     - `public/` is the static directory where Express will serve static files from
 

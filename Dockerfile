@@ -24,10 +24,16 @@ ENV NODE_ENV="${NODE_ENV}" \
   PATH="${PATH}:/node_modules/.bin" \
   USER="node"
 
+COPY --from=nickjj/stampy:v0.1.0 /usr/local/bin/stampy /usr/local/bin/stampy
 COPY --chown=node:node . ..
 
 RUN if [ "${NODE_ENV}" != "development" ]; then \
-  ../run yarn:build:js && ../run yarn:build:css; else mkdir -p /app/public; fi
+  ../run yarn:build:js \
+  && ../run yarn:build:css \
+  && stampy digest --compress gzip --include '*/**/*' /app/public; \
+  else \
+  mkdir -p /app/public; \
+  fi
 
 CMD ["bash"]
 

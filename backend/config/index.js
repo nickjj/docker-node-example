@@ -13,6 +13,7 @@ function processEnvRequired(key) {
 config.express = {
   port: process.env.PORT || 8000,
   secret: processEnvRequired('SECRET_KEY'),
+  assetUrl: process.env.APP_ASSET_URL || '',
 };
 
 config.pg = {
