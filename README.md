@@ -19,19 +19,19 @@ late 2014.
 
 ## 🧾 Table of contents
 
-- [Tech stack](#tech-stack)
-- [Notable opinions and packages](#notable-opinions-and-packages)
-- [Running this app](#running-this-app)
-- [Files of interest](#files-of-interest)
+- [Tech stack](#-tech-stack)
+- [Notable opinions and packages](#-notable-opinions-and-packages)
+- [Running this app](#-running-this-app)
+- [Files of interest](#-files-of-interest)
   - [`.env`](#env)
   - [`run`](#run)
-- [Running a script to automate renaming the project](#running-a-script-to-automate-renaming-the-project)
-- [Updating dependencies](#updating-dependencies)
-- [See a way to improve something?](#see-a-way-to-improve-something)
-- [Additional resources](#additional-resources)
+- [Running a script to automate renaming the project](#-running-a-script-to-automate-renaming-the-project)
+- [Updating dependencies](#-updating-dependencies)
+- [See a way to improve something?](#-see-a-way-to-improve-something)
+- [Additional resources](#-additional-resources)
   - [Learn more about Docker and Node](#learn-more-about-docker-and-node)
   - [Deploy to production](#deploy-to-production)
-- [About the author](#about-the-author)
+- [About the author](#-about-the-author)
 
 ## 🧬 Tech stack
 
@@ -90,7 +90,7 @@ open an issue or PR.
     - Static file middleware is enabled
 - **Linting and testing**:
     - *[eslint](https://github.com/eslint/eslint)* is used to lint the code base using `airbnb-base`
-    - *[jest](https://github.com/facebook/jest)* for writing tests and reporting test coverage
+    - *[jest](https://github.com/jestjs/jest)* for writing tests and reporting test coverage
 - **Routes**:
     - Add `page` route to render a home page
     - Add `up` route to provide a few health check pages
